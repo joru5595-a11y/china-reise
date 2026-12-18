@@ -1,6 +1,6 @@
 // Offline-Cache für den Reiseplan China (GitHub Pages).
 // Cache zuerst: startet sofort, auch ohne Netz. Mit Netz wird im Hintergrund aktualisiert.
-const C = "reiseplan-china-202612182251";
+const C = "reiseplan-china-202612182327";
 const FILES = ["./", "./index.html", "./sw.js", "./manifest.json", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png", "./media/intro-pek.webp", "./media/intro-xian.webp", "./media/intro-cd.webp", "./media/intro-cq.webp"];
 self.addEventListener("install", e => {
   self.skipWaiting();
